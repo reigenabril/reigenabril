@@ -8,7 +8,7 @@
 <h3 align="center">Estudiante de Ciencia de Datos en Organizaciones (UNLP)</h3> <p align="center"> 📍 La Plata, Argentina &nbsp;&nbsp; </p>
 
 <p align="center">
-  <img src="https://ghstats.dev/api/langs?username=reigenabril&theme=sakura" alt="Top Languages" width="495" />
+  <img src="https://ghstats.dev/api/langs?username=reigenabril&theme=sakura" alt="Top Languages" width="495"/>
 </p>
 
 <h4 align="center";">Mis contribuciones del último año:</h4>
